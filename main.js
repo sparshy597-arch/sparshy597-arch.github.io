@@ -4,9 +4,9 @@ const SONG = { spotify: "spotify:track:5TRPicyLGbAF2LGBFbHGvO" }; // Flashing Li
 
 const GH = "https://github.com/sparshy597-arch";
 const PROJECTS = [
-  { id: "hive", name: "Hive", tag: "A team of AI agents that works while you watch.", status: ["New", "#60a5fa"], img: "assets/shots/hive.jpg",
+  { id: "hive", name: "Hive", tag: "A team of AI agents that works while you watch.", status: ["Open source", "#4ade80"], img: "assets/shots/hive.png",
     desc: "A lead agent plans the task, five specialists work on it in parallel, a critic reviews, and you get one finished result. Every agent's thinking streams live.",
-    tags: ["Node.js", "Claude API", "Ollama", "SSE"], note: "Coming to GitHub" },
+    tags: ["Node.js", "Claude API", "Ollama", "SSE"], repo: GH + "/hive" },
   { id: "bablu", name: "Bablu Bouncer", tag: "A 3D driving game in the browser.", status: ["Play it", "#fbbf24"], img: "assets/shots/bablu.jpg",
     desc: "A game I made with Divydev: drive a monster truck around a 3D world, right in your browser. No install.",
     tags: ["JavaScript", "3D", "Game dev"], demo: "https://sparshy597-arch.github.io/bablu-bouncer/", repo: GH + "/bablu-bouncer" },
