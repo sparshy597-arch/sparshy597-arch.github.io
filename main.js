@@ -86,7 +86,7 @@ matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.match
 const arrow = `<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
 $("[data-projects]").innerHTML = PROJECTS.map((p) => {
   const inner = p.img
-    ? `<img src="${p.img}" alt="${esc(p.name)}: ${esc(p.tag)}" width="1200" height="750" loading="lazy">`
+    ? `<img src="${p.img}" alt="${esc(p.name)}: ${esc(p.tag)}" width="1200" height="750" loading="lazy" decoding="async">`
     : `<div class="shot-card"><b>${esc(p.name)}</b><span>${esc(p.tags.join(" · "))}</span></div>`;
   const media = `<${p.demo || p.repo ? `a href="${p.demo || p.repo}" target="_blank" rel="noopener"` : "div"} class="shot">${inner}</${p.demo || p.repo ? "a" : "div"}>`;
   const links = [
@@ -121,7 +121,7 @@ const initTabs = (selector, onSelect) => {
 
 // stack
 $("[data-stack]").innerHTML = STACK.map(([n, i, f, ink]) =>
-  `<span class="tool" data-f="${f}">${i ? `<img src="assets/icons/${i}.svg" alt="" ${ink ? 'class="ink"' : ""}>` : `<b style="font:600 12px var(--mono);color:#a78bfa;width:20px;text-align:center">C#</b>`}${n}</span>`).join("");
+  `<span class="tool" data-f="${f}">${i ? `<img src="assets/icons/${i}.svg" alt="" width="20" height="20" loading="lazy" decoding="async" ${ink ? 'class="ink"' : ""}>` : `<b style="font:600 12px var(--mono);color:#a78bfa;width:20px;text-align:center">C#</b>`}${n}</span>`).join("");
 initTabs("#stack [data-f]", (b) => {
   $$(".tool").forEach((t) => t.classList.toggle("off", b.dataset.f !== "all" && !t.dataset.f.split(" ").includes(b.dataset.f)));
 });
@@ -234,7 +234,7 @@ const WATCH = [
   ["Gone Girl", "m_gonegirl.jpg", "Film · 2014"],
 ];
 const poster = (name, img, sub, cat) => `<figure class="poster" ${cat ? `data-g="${cat}"` : ""}>
-  ${img ? `<img src="assets/fav/${img}" alt="${esc(name)} poster" width="400" height="600" loading="lazy">`
+  ${img ? `<img src="assets/fav/${img}" alt="${esc(name)} poster" width="400" height="600" loading="lazy" decoding="async">`
         : `<div class="mc" aria-label="${esc(name)}"><span>MINECRAFT</span></div>`}
   <figcaption><b>${esc(name)}</b><span>${esc(sub)}</span></figcaption></figure>`;
 $("[data-games]").innerHTML = GAMES.map(([n, i, c, s]) => poster(n, i, s, c)).join("");
