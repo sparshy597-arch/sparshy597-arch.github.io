@@ -146,15 +146,27 @@ if (C.days.length) {
 
 // ---------- song: Spotify's official iFrame API ----------
 const playBtn = $("[data-play]"), np = $("[data-np]");
-let controller = null, wantPlay = false, apiLoading = false;
+let controller = null, wantPlay = false, apiLoading = false, needSeekZero = false;
 function setPlaying(on) { playBtn.setAttribute("aria-pressed", on); playBtn.classList.remove("loading"); }
 function loadSpotify() {
   if (apiLoading) return; apiLoading = true;
   window.onSpotifyIframeApiReady = (IFrameAPI) => {
     IFrameAPI.createController($("#spotify-embed"), { uri: SONG.spotify, width: "100%", height: 80, theme: "dark" }, (ctrl) => {
       controller = ctrl;
-      ctrl.addListener("playback_update", (e) => setPlaying(!e.data.isPaused));
-      ctrl.addListener("ready", () => { if (wantPlay) { ctrl.seek(0); ctrl.play(); } });
+      ctrl.addListener("playback_update", (e) => {
+        setPlaying(!e.data.isPaused);
+        if (needSeekZero && !e.data.isPaused) {
+          needSeekZero = false;
+          if (e.data.position > 1) ctrl.seek(0);
+        }
+      });
+      ctrl.addListener("ready", () => {
+        if (wantPlay) {
+          needSeekZero = true;
+          ctrl.play();
+          setTimeout(() => ctrl.seek(0), 120);
+        }
+      });
     });
   };
   const s = document.createElement("script");
