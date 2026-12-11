@@ -64,10 +64,11 @@ const nav = $("[data-nav]");
 const onScroll = () => nav.classList.toggle("scrolled", scrollY > 8);
 addEventListener("scroll", onScroll, { passive: true }); onScroll();
 const navLinks = $$(".links a");
+const navTargets = new Set(navLinks.map((a) => a.getAttribute("href")?.slice(1)));
 const io = new IntersectionObserver((es) => es.forEach((e) => {
   if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
 }), { rootMargin: "-45% 0px -50% 0px" });
-$$("main section[id]").forEach((s) => io.observe(s));
+$$("main section[id]").forEach((s) => { if (navTargets.has(s.id)) io.observe(s); });
 const menu = $("[data-menu]"), mnav = $("#mnav");
 const setMenu = (open) => { menu.setAttribute("aria-expanded", open); menu.setAttribute("aria-label", open ? "Close menu" : "Open menu"); mnav.hidden = !open; document.body.style.overflow = open ? "hidden" : ""; };
 menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
