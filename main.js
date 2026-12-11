@@ -194,12 +194,24 @@ $("[data-play2]")?.addEventListener("click", playIt);
 // ---------- banner video ----------
 const vid = $("[data-video]"), vbtn = $("[data-vpause]");
 if (vid) {
+  let vidLoaded = false;
   const setV = (paused) => { vbtn.setAttribute("aria-pressed", paused); vbtn.setAttribute("aria-label", paused ? "Play the banner video" : "Pause the banner video"); };
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { vid.removeAttribute("autoplay"); vid.pause(); }
-  setV(vid.paused);
+  const loadVid = (playAfter = true) => {
+    if (vidLoaded) return;
+    vidLoaded = true;
+    $$("source[data-src]", vid).forEach((s) => { s.src = s.dataset.src; s.removeAttribute("data-src"); });
+    vid.load();
+    if (playAfter) vid.play().catch(() => {});
+  };
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+  setV(true);
+  if (!reduced) {
+    const startVid = () => (window.requestIdleCallback || ((fn) => setTimeout(fn, 150)))(() => loadVid(true));
+    if (document.readyState === "complete") startVid(); else addEventListener("load", startVid, { once: true });
+  }
   vid.addEventListener("play", () => setV(false));
   vid.addEventListener("pause", () => setV(true));
-  vbtn.addEventListener("click", () => { if (vid.paused) vid.play().catch(() => {}); else vid.pause(); });
+  vbtn.addEventListener("click", () => { if (!vidLoaded) loadVid(true); else if (vid.paused) vid.play().catch(() => {}); else vid.pause(); });
   vid.addEventListener("error", () => vbtn.hidden = true, true);
 }
 
