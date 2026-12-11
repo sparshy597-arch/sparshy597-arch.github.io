@@ -247,4 +247,3 @@ h2{font:400 clamp(38px,4.6vw,52px)/1 var(--serif);letter-spacing:-.01em}
   linear-gradient(180deg,#6cbf3a 0 22%,#5a9e30 22% 26%,#8b5a2b 26% 100%);position:relative;overflow:hidden}
 .mc::before{content:"";position:absolute;inset:26% 0 0;background-image:linear-gradient(90deg,rgba(0,0,0,.12) 50%,transparent 50%),linear-gradient(rgba(0,0,0,.12) 50%,transparent 50%);background-size:24px 24px;opacity:.6}
 .mc span{position:relative;font:700 19px var(--mono);letter-spacing:.06em;color:#fff;text-shadow:3px 3px 0 #3a3a3a,-1px -1px 0 #3a3a3a;background:rgba(0,0,0,.25);padding:6px 10px;border-radius:6px}
-#games .filters{margin-left:auto}
