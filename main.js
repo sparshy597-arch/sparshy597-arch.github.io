@@ -92,13 +92,30 @@ $("[data-projects]").innerHTML = PROJECTS.map((p) => {
     <div class="p-links">${links}</div></article>`;
 }).join("");
 
+const initTabs = (selector, onSelect) => {
+  const tabs = $$(selector);
+  const select = (b) => {
+    tabs.forEach((x) => x.setAttribute("aria-selected", x === b));
+    onSelect(b);
+  };
+  tabs.forEach((b, idx) => {
+    b.addEventListener("click", () => select(b));
+    b.addEventListener("keydown", (e) => {
+      const next = { ArrowRight: (idx + 1) % tabs.length, ArrowLeft: (idx - 1 + tabs.length) % tabs.length, Home: 0, End: tabs.length - 1 }[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      tabs[next].focus();
+      select(tabs[next]);
+    });
+  });
+};
+
 // stack
 $("[data-stack]").innerHTML = STACK.map(([n, i, f, ink]) =>
   `<span class="tool" data-f="${f}">${i ? `<img src="assets/icons/${i}.svg" alt="" ${ink ? 'class="ink"' : ""}>` : `<b style="font:600 12px var(--mono);color:#a78bfa;width:20px;text-align:center">C#</b>`}${n}</span>`).join("");
-$$("[data-f]").forEach((b) => b.addEventListener("click", () => {
-  $$("[data-f]").forEach((x) => x.setAttribute("aria-selected", x === b));
+initTabs("#stack [data-f]", (b) => {
   $$(".tool").forEach((t) => t.classList.toggle("off", b.dataset.f !== "all" && !t.dataset.f.split(" ").includes(b.dataset.f)));
-}));
+});
 
 // github graph with month labels
 const C = window.CONTRIB || { total: 0, days: [] };
@@ -189,7 +206,6 @@ const poster = (name, img, sub, cat) => `<figure class="poster" ${cat ? `data-g=
   <figcaption><b>${esc(name)}</b><span>${esc(sub)}</span></figcaption></figure>`;
 $("[data-games]").innerHTML = GAMES.map(([n, i, c, s]) => poster(n, i, s, c)).join("");
 $("[data-watch]").innerHTML = WATCH.map(([n, i, s]) => poster(n, i, s)).join("");
-$$("[data-gf]").forEach((b) => b.addEventListener("click", () => {
-  $$("[data-gf]").forEach((x) => x.setAttribute("aria-selected", x === b));
+initTabs("#games [data-gf]", (b) => {
   $$("[data-games] .poster").forEach((p) => p.classList.toggle("off", b.dataset.gf !== "all" && p.dataset.g !== b.dataset.gf));
-}));
+});
