@@ -72,7 +72,8 @@ const menu = $("[data-menu]"), mnav = $("#mnav");
 const setMenu = (open) => { menu.setAttribute("aria-expanded", open); menu.setAttribute("aria-label", open ? "Close menu" : "Open menu"); mnav.hidden = !open; document.body.style.overflow = open ? "hidden" : ""; };
 menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
 $$("a", mnav).forEach((a) => a.addEventListener("click", () => setMenu(false)));
-addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+addEventListener("keydown", (e) => { if (e.key === "Escape" && !mnav.hidden) { setMenu(false); menu.focus(); } });
+matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.matches && !mnav.hidden) setMenu(false); });
 
 // projects
 const arrow = `<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
