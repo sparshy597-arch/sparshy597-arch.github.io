@@ -140,7 +140,7 @@ function loadSpotify() {
   };
   const s = document.createElement("script");
   s.src = "https://open.spotify.com/embed/iframe-api/v1"; s.async = true;
-  s.onerror = () => { playBtn.classList.remove("loading"); window.open("https://open.spotify.com/track/" + SONG.spotify.split(":").pop(), "_blank", "noopener"); };
+  s.onerror = () => { apiLoading = false; wantPlay = false; playBtn.classList.remove("loading"); window.open("https://open.spotify.com/track/" + SONG.spotify.split(":").pop(), "_blank", "noopener"); };
   document.body.appendChild(s);
 }
 const playIt = () => {
