@@ -155,8 +155,11 @@ $("[data-play2]")?.addEventListener("click", playIt);
 const vid = $("[data-video]"), vbtn = $("[data-vpause]");
 if (vid) {
   const setV = (paused) => { vbtn.setAttribute("aria-pressed", paused); vbtn.setAttribute("aria-label", paused ? "Play the banner video" : "Pause the banner video"); };
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { vid.removeAttribute("autoplay"); vid.pause(); setV(true); }
-  vbtn.addEventListener("click", () => { if (vid.paused) { vid.play(); setV(false); } else { vid.pause(); setV(true); } });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { vid.removeAttribute("autoplay"); vid.pause(); }
+  setV(vid.paused);
+  vid.addEventListener("play", () => setV(false));
+  vid.addEventListener("pause", () => setV(true));
+  vbtn.addEventListener("click", () => { if (vid.paused) vid.play().catch(() => {}); else vid.pause(); });
   vid.addEventListener("error", () => vbtn.hidden = true, true);
 }
 
