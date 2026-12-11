@@ -76,11 +76,8 @@ addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
 // projects
 const arrow = `<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
-const oursCols = [["#7a5c43", "#3a2a1f"], ["#41606e", "#1d2c33"], ["#5f6b48", "#2a3020"], ["#6e4848", "#2e1d1d"], ["#4a5568", "#20242d"], ["#8a7350", "#3a2f20"], ["#3e6150", "#1a2a22"], ["#485f6e", "#1d2830"]];
 $("[data-projects]").innerHTML = PROJECTS.map((p) => {
-  const media = p.mock === "ours"
-    ? `<div class="shot mock-ours" aria-hidden="true"><div class="app">${oursCols.map(([a, b]) => `<i style="--a:${a};--b:${b}"></i>`).join("")}</div></div>`
-    : `<${p.demo || p.repo ? `a href="${p.demo || p.repo}" target="_blank" rel="noopener"` : "div"} class="shot"><img src="${p.img}" alt="${esc(p.name)}: ${esc(p.tag)}" width="1200" height="750" loading="lazy"></${p.demo || p.repo ? "a" : "div"}>`;
+  const media = `<${p.demo || p.repo ? `a href="${p.demo || p.repo}" target="_blank" rel="noopener"` : "div"} class="shot"><img src="${p.img}" alt="${esc(p.name)}: ${esc(p.tag)}" width="1200" height="750" loading="lazy"></${p.demo || p.repo ? "a" : "div"}>`;
   const links = [
     p.demo ? `<a class="btn sm primary" href="${p.demo}" target="_blank" rel="noopener">${p.id === "bablu" ? "Play" : "Live"} ${arrow}</a>` : "",
     p.repo ? `<a class="btn sm" href="${p.repo}" target="_blank" rel="noopener"><img src="assets/icons/ui-github.svg" alt="" width="14" height="14"> Repo</a>` : "",
