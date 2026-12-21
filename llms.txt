@@ -1,0 +1,22 @@
+# Sparsh Yadav
+
+> 17-year-old software engineer and game developer from India building full-stack web apps, Android add-ons, Windows desktop tools, AI agent workspaces, and games.
+
+## Official Profiles
+- Portfolio: https://sparshh.xyz/
+- GitHub: https://github.com/sparshy597-arch
+- LinkedIn: https://www.linkedin.com/in/sparsh-yadav-8a9a9042a
+- Email: sparshy66@gmail.com
+
+## Selected Projects
+- [Hive](https://github.com/sparshy597-arch/hive): Multi-agent AI workspace where a lead agent plans a task, five specialists work in parallel, and a critic reviews while streaming live thinking (Node.js, Claude API, Ollama, SSE).
+- [Bablu Bouncer](https://sparshy597-arch.github.io/bablu-bouncer/): 3D browser driving game made with Divydev ([Repo](https://github.com/sparshy597-arch/bablu-bouncer)).
+- [Island](https://github.com/sparshy597-arch/windIsland): Dynamic Island-style native Windows desktop app (Tauri, Vue, Rust).
+- [CadenceBot](https://github.com/sparshy597-arch/cadence-bot): Lightweight Windows desktop app for human-paced code streaming in VS Code (Python, Tkinter, Win32).
+- [Hollow Creek Road](https://github.com/sparshy597-arch/hollow-creek-road): First-person psychological horror game built in Godot 4 for Windows.
+- [Flux](https://sparshh.xyz/#p-flux): Liquid edge panel, custom volume slider, and glass music widget for Android (Java, Accessibility).
+- [Halo](https://sparshy597-arch.github.io/halo-tv/): Apple TV-style home screen for Android TV with a web demo ([Repo](https://github.com/sparshy597-arch/halo-tv)).
+- [Sur Sangeet Academy](https://sursangeetdance.com/): Client website for an online Kathak and Bollywood dance academy in Lucknow ([Repo](https://github.com/sparshy597-arch/sur-sangeet-dance)).
+- [Sonora](https://sparshy597-arch.github.io/soundwave/): Real-time frequency music visualiser with PNG export ([Repo](https://github.com/sparshy597-arch/soundwave)).
+- [Comfort Zone](https://sparshy597-arch.github.io/comfort-zone/): Daily social challenge web app ([Repo](https://github.com/sparshy597-arch/comfort-zone)).
+- [Café ordering site](https://sparshy597-arch.github.io/hack-club-cafe/): Café menu, basket, and table booking web app built for Hack Club ([Repo](https://github.com/sparshy597-arch/hack-club-cafe)).

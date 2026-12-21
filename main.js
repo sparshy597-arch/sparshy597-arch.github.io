@@ -84,9 +84,10 @@ matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.match
 
 // projects
 const arrow = `<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
-$("[data-projects]").innerHTML = PROJECTS.map((p) => {
+const projectsEl = $("[data-projects]");
+if (projectsEl && !projectsEl.children.length) projectsEl.innerHTML = PROJECTS.map((p) => {
   const inner = p.img
-    ? `<img src="${p.img}" alt="${esc(p.name)}: ${esc(p.tag)}" width="1200" height="750" loading="lazy" decoding="async">`
+    ? `<img src="${p.img}" alt="${esc(p.name)} by Sparsh Yadav: ${esc(p.tag)}" width="1200" height="750" loading="lazy" decoding="async">`
     : `<div class="shot-card"><b>${esc(p.name)}</b><span>${esc(p.tags.join(" · "))}</span></div>`;
   const media = `<${p.demo || p.repo ? `a href="${p.demo || p.repo}" target="_blank" rel="noopener"` : "div"} class="shot">${inner}</${p.demo || p.repo ? "a" : "div"}>`;
   const links = [

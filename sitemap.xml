@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sparshh.xyz/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/photos/avatar.jpg</image:loc>
+      <image:title>Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hive.png</image:loc>
+      <image:title>Hive multi-agent AI workspace by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/bablu.jpg</image:loc>
+      <image:title>Bablu Bouncer 3D browser driving game by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/island.jpg</image:loc>
+      <image:title>Island Dynamic Island for Windows by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/flux.jpg</image:loc>
+      <image:title>Flux Android add-ons by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/halo.jpg</image:loc>
+      <image:title>Halo Android TV home screen by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/sursangeet.jpg</image:loc>
+      <image:title>Sur Sangeet Academy website built by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/soundwave.jpg</image:loc>
+      <image:title>Sonora music visualiser by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/comfort.jpg</image:loc>
+      <image:title>Comfort Zone social challenge web app by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hackclub.jpg</image:loc>
+      <image:title>Hack Club café ordering website by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+</urlset>
