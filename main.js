@@ -10,13 +10,13 @@ const PROJECTS = [
   { id: "bablu", name: "Bablu Bouncer", tag: "A 3D driving game in the browser.", status: ["Play it", "#fbbf24"], img: "assets/shots/bablu.jpg",
     desc: "A game I made with Divydev: drive a monster truck around a 3D world, right in your browser. No install.",
     tags: ["JavaScript", "3D", "Game dev"], demo: "https://sparshy597-arch.github.io/bablu-bouncer/", repo: GH + "/bablu-bouncer" },
-  { id: "island", name: "Island", tag: "A Dynamic Island for Windows.", status: ["Open source", "#60a5fa"], img: "assets/shots/island.jpg",
+  { id: "island", slug: "island", name: "Island", tag: "A Dynamic Island for Windows.", status: ["Open source", "#60a5fa"], img: "assets/shots/island.jpg",
     desc: "A glass pill at the top of the screen with now playing, volume, charging and clipboard live activities. Native Windows desktop app.",
     tags: ["Tauri", "Vue", "Rust"], repo: GH + "/windIsland" },
-  { id: "cadence-bot", name: "CadenceBot", tag: "Human-paced code streaming in VS Code.", status: ["Open source", "#4ade80"],
+  { id: "cadence-bot", slug: "cadence-bot", name: "CadenceBot", tag: "Human-paced code streaming in VS Code.", status: ["Open source", "#4ade80"], img: "assets/shots/cadence-bot.jpg",
     desc: "A lightweight Windows desktop app that types code into VS Code at natural human speed with realistic pauses and typo corrections.",
     tags: ["Python", "Tkinter", "Win32"], repo: GH + "/cadence-bot" },
-  { id: "hollow-creek-road", name: "Hollow Creek Road", tag: "First-person psychological horror game.", status: ["Windows", "#f472b6"],
+  { id: "hollow-creek-road", slug: "hollow-creek-road", name: "Hollow Creek Road", tag: "First-person psychological horror game.", status: ["Windows", "#f472b6"], img: "assets/shots/hollow-creek-road.jpg",
     desc: "A first-person psychological horror game built in Godot 4 for Windows. Available to download from GitHub Releases.",
     tags: ["Godot 4", "GDScript", "3D"], repo: GH + "/hollow-creek-road" },
   { id: "flux", name: "Flux", tag: "Android add-ons, running on my phone.", status: ["On my phone", "#4ade80"], img: "assets/shots/flux.jpg",
@@ -86,17 +86,19 @@ matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.match
 const arrow = `<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
 const projectsEl = $("[data-projects]");
 if (projectsEl && !projectsEl.children.length) projectsEl.innerHTML = PROJECTS.map((p) => {
+  const pageUrl = p.slug ? `/projects/${p.slug}/` : `/projects/${p.id}/`;
   const inner = p.img
     ? `<img src="${p.img}" alt="${esc(p.name)} by Sparsh Yadav: ${esc(p.tag)}" width="1200" height="750" loading="lazy" decoding="async">`
     : `<div class="shot-card"><b>${esc(p.name)}</b><span>${esc(p.tags.join(" · "))}</span></div>`;
-  const media = `<${p.demo || p.repo ? `a href="${p.demo || p.repo}" target="_blank" rel="noopener"` : "div"} class="shot">${inner}</${p.demo || p.repo ? "a" : "div"}>`;
+  const media = `<a href="${pageUrl}" class="shot">${inner}</a>`;
   const links = [
     p.demo ? `<a class="btn sm primary" href="${p.demo}" target="_blank" rel="noopener">${p.id === "bablu" ? "Play" : "Live"} ${arrow}</a>` : "",
     p.repo ? `<a class="btn sm" href="${p.repo}" target="_blank" rel="noopener"><img src="assets/icons/ui-github.svg" alt="" width="14" height="14"> Repo</a>` : "",
     !p.demo && !p.repo ? `<span class="p-note">${p.note || "Coming soon"}</span>` : "",
+    `<a class="p-more" href="${pageUrl}">Details →</a>`,
   ].join("");
   return `<article class="proj" id="p-${p.id}">${media}
-    <div class="p-top"><h3>${esc(p.name)}</h3><span class="status" style="--c:${p.status[1]}"><i></i>${p.status[0]}</span></div>
+    <div class="p-top"><h3><a href="${pageUrl}">${esc(p.name)}</a></h3><span class="status" style="--c:${p.status[1]}"><i></i>${p.status[0]}</span></div>
     <p class="p-tag">${esc(p.tag)}</p><p class="p-desc">${esc(p.desc)}</p>
     <ul class="tags">${p.tags.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
     <div class="p-links">${links}</div></article>`;

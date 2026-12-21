@@ -11,6 +11,10 @@
       <image:title>Sparsh Yadav</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://sparshh.xyz/assets/photos/og-card.jpg</image:loc>
+      <image:title>Sparsh Yadav — Software Engineer &amp; Game Developer</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://sparshh.xyz/assets/shots/hive.png</image:loc>
       <image:title>Hive multi-agent AI workspace by Sparsh Yadav</image:title>
     </image:image>
@@ -20,7 +24,15 @@
     </image:image>
     <image:image>
       <image:loc>https://sparshh.xyz/assets/shots/island.jpg</image:loc>
-      <image:title>Island Dynamic Island for Windows by Sparsh Yadav</image:title>
+      <image:title>Island (WinIsland) Dynamic Island for Windows by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/cadence-bot.jpg</image:loc>
+      <image:title>CadenceBot desktop interface by Sparsh Yadav</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hollow-creek-road.jpg</image:loc>
+      <image:title>Hollow Creek Road Godot 4 horror game screenshot by Sparsh Yadav</image:title>
     </image:image>
     <image:image>
       <image:loc>https://sparshh.xyz/assets/shots/flux.jpg</image:loc>
@@ -42,6 +54,132 @@
       <image:loc>https://sparshh.xyz/assets/shots/comfort.jpg</image:loc>
       <image:title>Comfort Zone social challenge web app by Sparsh Yadav</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hackclub.jpg</image:loc>
+      <image:title>Hack Club café ordering website by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/about/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/photos/avatar.jpg</image:loc>
+      <image:title>Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/hive/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hive.png</image:loc>
+      <image:title>Hive multi-agent AI workspace by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/bablu-bouncer/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/bablu.jpg</image:loc>
+      <image:title>Bablu Bouncer 3D browser driving game by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/island/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/island.jpg</image:loc>
+      <image:title>Island (WinIsland) Dynamic Island for Windows by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/cadence-bot/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/cadence-bot.jpg</image:loc>
+      <image:title>CadenceBot desktop interface by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/hollow-creek-road/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/hollow-creek-road.jpg</image:loc>
+      <image:title>Hollow Creek Road Godot 4 horror game screenshot by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/flux/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/flux.jpg</image:loc>
+      <image:title>Flux Android add-ons by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/halo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/halo.jpg</image:loc>
+      <image:title>Halo Android TV home screen by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/sur-sangeet-academy/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/sursangeet.jpg</image:loc>
+      <image:title>Sur Sangeet Academy website built by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/sonora/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/soundwave.jpg</image:loc>
+      <image:title>Sonora music visualiser by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/comfort-zone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sparshh.xyz/assets/shots/comfort.jpg</image:loc>
+      <image:title>Comfort Zone social challenge web app by Sparsh Yadav</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sparshh.xyz/projects/hack-club-cafe/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <image:image>
       <image:loc>https://sparshh.xyz/assets/shots/hackclub.jpg</image:loc>
       <image:title>Hack Club café ordering website by Sparsh Yadav</image:title>
