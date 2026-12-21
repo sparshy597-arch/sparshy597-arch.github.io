@@ -135,6 +135,7 @@ h2{font:400 clamp(38px,4.6vw,52px)/1 var(--serif);letter-spacing:-.01em}
 .btn:hover{transform:translateY(-1px);border-color:var(--mute)}
 .btn:active{transform:scale(.98)}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.primary img{filter:none}
 .btn.primary:hover{background:#e7e7e5}
 .btn.sm{height:38px;padding:0 15px;font-size:14px}
 .p-note{display:inline-flex;align-items:center;gap:7px;height:38px;font-size:13.5px;color:var(--dim)}
